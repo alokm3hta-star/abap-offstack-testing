@@ -1,0 +1,10 @@
+version = 1
+SPDX-PackageName = "abap-offstack-aunit"
+SPDX-PackageSupplier = "Alok Mehta"
+SPDX-PackageDownloadLocation = "https://github.com/alokm3hta-star/abap-offstack-testing"
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Alok Mehta"
+SPDX-License-Identifier = "Apache-2.0"

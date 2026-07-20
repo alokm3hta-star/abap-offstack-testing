@@ -1,0 +1,51 @@
+abap-offstack-aunit
+Copyright (c) 2026 Alok Mehta
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+--------------------------------------------------------------------------
+Third-party components
+--------------------------------------------------------------------------
+This skill does NOT bundle or redistribute the source of the components
+below. It fetches or references them at build/run time via the end user's
+own npm / git / GitHub Actions tooling. The notices are provided for
+provenance and courtesy; each component remains under its own licence.
+
+- abaplint (@abaplint/core, @abaplint/runtime, @abaplint/transpiler,
+  @abaplint/cli) — MIT License — Copyright (c) 2015 Lars Hvam
+  https://github.com/abaplint/abaplint
+  Invoked at run time (npx @abaplint/cli); not redistributed here.
+
+- open-abap-core — MIT License — Copyright (c) 2020 open-abap
+  https://github.com/open-abap/open-abap-core
+  git-cloned by run.mjs at a pinned commit during the user's build; not
+  redistributed here.
+
+- abaplint/actions-abaplint (GitHub Action) — MIT License —
+  Copyright (c) 2018 abaplint
+  https://github.com/abaplint/actions-abaplint
+  Referenced by workflow ref; not redistributed here.
+
+- Node.js dev dependencies resolved by `npm ci` from package-lock.json are
+  under permissive terms only (MIT, ISC, BSD-3-Clause, BlueOak-1.0.0). Their
+  source is fetched by the end user and is not redistributed by this
+  repository. Run `npm ci` then `npx license-checker` for the full list.
+
+--------------------------------------------------------------------------
+Derived configuration
+--------------------------------------------------------------------------
+abaplint.json was generated from the output of `abaplint --default`
+(abaplint, MIT, Copyright (c) 2015 Lars Hvam) and then modified with three
+documented changes. See references/ci-wiring.md for the deviations.
+
+--------------------------------------------------------------------------
+Trademarks
+--------------------------------------------------------------------------
+SAP and ABAP are trademarks or registered trademarks of SAP SE (or an SAP
+affiliate) in Germany and other countries. "abaplint" is the name of an
+independent open-source project. These names are used here nominatively to
+describe interoperability and tooling only. This skill is an independent
+work and is not affiliated with, sponsored by, or endorsed by SAP SE or the
+abaplint project. No trademark rights are granted under the Apache License,
+Version 2.0 (Section 6) or under the MIT/ISC/BSD licences of the components
+referenced above.

@@ -1,0 +1,7 @@
+# macOS
+.DS_Store
+
+# Node / off-stack runner artefacts (should never be committed to the skill repo)
+node_modules/
+build/
+vendor-open-abap-core/
